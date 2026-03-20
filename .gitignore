@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+package-lock.json
+skills-lock.json
+
+# Build output
+out/
+dist/
+build/
+
+# Remotion cache
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+tmp/
+tmp/
+.scratch/
+scratch/
+
+# Agent folders (keep config only)
+.adal/
+.agents/
+.claude/
+.kilocode/
+.kiro/
+.qwen/
+.mcp.json
+
+# TypeScript
+*.tsbuildinfo

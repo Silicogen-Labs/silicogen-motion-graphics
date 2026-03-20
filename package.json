@@ -1,0 +1,25 @@
+{
+  "name": "silicogen-videos",
+  "version": "1.0.0",
+  "description": "SilicogenAI brand videos — built with Remotion",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render src/index.ts BrandIntro out/brand-intro.mp4",
+    "build:origin": "npx remotion render src/index.ts OriginStory out/origin-story.mp4",
+    "build:local": "npx remotion render src/index.ts BrandIntro out/brand-intro.mp4",
+    "render:logo": "npx remotion render src/index.ts LogoReveal out/logo-reveal.mp4",
+    "render:all": "npx remotion render src/index.ts BrandIntro out/brand-intro.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "4.0.438",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
